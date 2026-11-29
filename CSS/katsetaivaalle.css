@@ -276,7 +276,7 @@ video,
 }
 
 
-.välineet {
+.valineet {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -287,7 +287,7 @@ video,
 }
 
 
-.välineet img {
+.valineet img {
     width: 180px;
     height: 120px;
     object-fit: cover;
@@ -295,7 +295,7 @@ video,
 }
 
 
-.välineet h3 {
+.valineet h3 {
     color: black;
     text-align: left;
     font-size: 18px;
@@ -328,7 +328,7 @@ video,
 
 }
 
-.kuvatvierekkäin {
+.kuvatvierekkain {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -414,12 +414,12 @@ fieldset {
 }
 
 
-.kenttä {
+.kentta {
     margin-bottom: 12px;
 }
 
 
-.kenttä label {
+.kentta label {
     display: block;
     margin-bottom: 5px;
     font-weight: bold;
@@ -462,7 +462,7 @@ button {
     border-radius: 5px;
     padding: 10px 20px;
     cursor: pointer;
-    border: 2px solid rgb(245, 201, 5);
+    border: 2px solid rgb(209, 195, 137);
     font-weight: bold;
 }
 
@@ -471,6 +471,14 @@ button:hover {
     background-color: black;
     color: rgb(245, 201, 5);
     border: 2px solid rgb(245, 201, 5);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid rgb(245, 201, 5);
+    outline-offset: 2px;
+    border-radius: 1px;
 }
 
 
@@ -566,3 +574,93 @@ a[href$=".html"] {
 a:hover {
     text-decoration: underline;
 }
+
+
+/*responsiivisuus*/
+
+@media (max-width: 620px) {
+    .nav {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .nav a {
+        font-size: 14px;
+
+    }
+
+    .header p {
+        font-size: 17px;
+    }
+
+
+}
+
+
+
+@media (max-width: 490px) {
+    h1 {
+        font-size: 26px;
+
+    }
+
+    .header p {
+        font-size: 15px;
+    }
+
+    .nav {
+        gap: 4px;
+        padding: 6px;
+    }
+
+    .nav a {
+        font-size: 12px;
+
+    }
+
+    h2 {
+        font-size: 20px;
+
+    }
+
+    /*tapahtuu tänään sivu*/
+
+   .taivaskortti p {
+    font-size: 16px;
+   }
+.tieto p{
+    font-size: 15px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+.ylos {
+    width: 27px;
+    height: 27px;
+    font-size: 18px;
+}
+ /*milloin sivu*/
+
+ .aikakortti p {
+    font-size: 15px;
+ }
+.valineet h3{
+
+font-size: 15px;
+}
+
+/*taivaantapahtumat sivu*/
+
+.tapahtuma p {
+    font-size: 16px;
+    
+}
+ table {
+    width: 60%;
+    font-size: 13px;
+ }
+
+
+    } 
